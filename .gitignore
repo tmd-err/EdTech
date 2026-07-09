@@ -1,0 +1,67 @@
+# ==========================================
+# 1. DEPENDENCIES & PACKAGE MANAGERS
+# ==========================================
+/node_modules
+/vendor/
+/.pnp
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
+
+# ==========================================
+# 2. NEXT.JS & FRONTEND COMPILING
+# ==========================================
+/.next/
+/out/
+/build
+/coverage
+*.tsbuildinfo
+next-env.d.ts
+
+# ==========================================
+# 3. LARAVEL RUNTIME & CACHE FOOTPRINTS
+# ==========================================
+backend/bootstrap/cache/*
+backend/storage/*.key
+backend/storage/framework/cache/data/*
+backend/storage/framework/sessions/*
+backend/storage/framework/testing/*
+backend/storage/framework/views/*
+
+# ==========================================
+# 4. DATABASE CORES (CRITICAL)
+# ==========================================
+*.sql
+*.sql.gz
+*.dump
+
+# ==========================================
+# 5. ENVIRONMENT SECRETS (ANTI-LEAK CAPS)
+# ==========================================
+.env
+.env.local
+.env.production
+.env.development
+.env.local.php
+.env.testing.php
+
+# ==========================================
+# 6. SYSTEM FILES & DEBUG LOGS
+# ==========================================
+.DS_Store
+Thumbs.db
+*.pem
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+.vercel
+.idea/
+.vscode/
+
+# VS Code Local History
+.history/
